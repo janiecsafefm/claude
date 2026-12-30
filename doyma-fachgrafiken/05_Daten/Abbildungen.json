@@ -1,0 +1,569 @@
+[
+  {
+    "abbildungs_id": "abb-mbo-3",
+    "kommentar_id": "mbo-3",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-3",
+    "folie": 1,
+    "titel": "Nachbelegung im Betrieb",
+    "caption": "Vier Zustände einer Nachbelegung. Der Schutzbedarf besteht auch zwischen den Abnahmen.",
+    "alt": "Vier Schnitte durch eine Wand mit Leitung: verschlossen, geöffnet, vorläufig gesichert, nach Ergänzung einer zweiten Leitung wieder verschlossen. Darunter verläuft ein Pfeil von der Abnahme des Bestands zur Abnahme nach dem Eingriff mit der Aufschrift Schutzbedarf besteht ohne Unterbrechung.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 3 Sätze 1 und 2, Druckseite 9, PDF-Seite 9 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Art der vorläufigen Sicherung im Einzelfall festlegen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-3.png",
+    "png_app": "03_PNG_App/abb-mbo-3.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-14",
+    "kommentar_id": "mbo-14",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-14",
+    "folie": 2,
+    "titel": "Schutzkette am Flur",
+    "caption": "Raumabschluss an der Flurwand und Leitungen im Rettungsweg sind zwei getrennte Prüfungen.",
+    "alt": "Schnitt durch Brandraum und Flur. Eine Leitung führt durch eine verschlossene Wandöffnung in den Flur. Marke 1 steht an der Durchführung für den Raumabschluss, Marke 2 an der Flurtrasse für den Rettungsweg. Ein Pfeil zeigt den Angriffsweg der Feuerwehr durch den notwendigen Flur und die Tür in den Brandraum.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 14, Druckseite 14, PDF-Seite 14 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 40 Abs. 1 und 2, Druckseite 36, PDF-Seite 36 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-14.png",
+    "png_app": "03_PNG_App/abb-mbo-14.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-16a-1",
+    "kommentar_id": "mbo-16a-1",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-16a-1",
+    "folie": 3,
+    "titel": "Produkt und Bauart",
+    "caption": "Bauprodukte, Bauteil und fertige Bauart sind verschiedene Nachweisgegenstände.",
+    "alt": "Links Rohr, Manschette und Mörtel als Einzelteile, in der Mitte eine Trennwand mit Öffnung, rechts die fertige Durchführung mit Rohr, Mörtelverschluss und Manschetten auf beiden Wandseiten. Den Einzelteilen ist die Verwendbarkeit zugeordnet, der fertigen Durchführung die Anwendbarkeit.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 16a Abs. 1, Druckseite 15, PDF-Seite 15 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, §§ 16b bis 20, Druckseite 16 bis 18, PDF-Seite 16 bis 18 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 2 Abs. 10 und 11, Druckseite 8, PDF-Seite 8 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Der passende Bauartnachweis muss Wandaufbau, Rohr und Verschluss erfassen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-16a-1.png",
+    "png_app": "03_PNG_App/abb-mbo-16a-1.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-16a-2",
+    "kommentar_id": "mbo-16a-2",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-16a-2",
+    "folie": 4,
+    "titel": "Nachweisweg der Bauart",
+    "caption": "Nachweiswege für Bauarten nach § 16a MBO, geordnet nach ihrem Tatbestand.",
+    "alt": "Entscheidungsschema. Frage: wesentliche Abweichung von bestimmten Technischen Baubestimmungen oder keine allgemein anerkannte Regel der Technik? Bei nein gilt die technische Regel mit Übereinstimmungsbestätigung. Bei ja folgen vier Alternativen: abP nach Absatz 3, aBG durch das DIBt, vBG durch die oberste Behörde, behördlicher Verzicht nach Absatz 4.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 16a Abs. 2 bis 5, Druckseite 15 und 16, PDF-Seite 15 und 16 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Musterrecht. Maßgebend ist die im Land eingeführte Fassung."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-16a-2.png",
+    "png_app": "03_PNG_App/abb-mbo-16a-2.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-16a-5",
+    "kommentar_id": "mbo-16a-5",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-16a-5",
+    "folie": 5,
+    "titel": "Soll-Ist-Vergleich",
+    "caption": "Soll-Ist-Vergleich einer Halterung. Die Abweichung ist nach ihrer Wirkung zu bewerten.",
+    "alt": "Zwei Schnitte im Vergleich. Links sitzt die Halterung im Abstand a zur Wand, rechts im größeren Abstand a plus x, zusätzlich wirkt eine Last F. Daneben steht der Bewertungsweg: Ist die Abweichung wesentlich, ist das Detail zu ändern oder ein passender Nachweis nötig. Andernfalls begründen, und der Anwender erklärt die Übereinstimmung.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 16a Abs. 5 Sätze 1 und 2, Druckseite 16, PDF-Seite 16 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 21 Abs. 2, Druckseite 18, PDF-Seite 18 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "P04: Wie wird eine nicht wesentliche Abweichung plausibilisiert? Soll-Ist-Vergleich, Begründung und verantwortlichen Anwender dokumentieren.",
+      "P04: Plausibilisierung der nicht wesentlichen Abweichung mit Soll-Ist-Vergleich, Begründung und verantwortlichem Anwender dokumentieren."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-16a-5.png",
+    "png_app": "03_PNG_App/abb-mbo-16a-5.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-40-1",
+    "kommentar_id": "mbo-40-1",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-40-1",
+    "folie": 6,
+    "titel": "Schutzbedarf am Durchbruch",
+    "caption": "Prüffolge für den Schutzbedarf einer Leitungsdurchführung nach § 40 Abs. 1 MBO.",
+    "alt": "Entscheidungsfolge mit drei Fragen: Schließt das Bauteil Räume ab? Ist Feuerwiderstand vorgeschrieben? Trifft eine der Ausnahmen Nummer 1, 2 oder 3 zu? Nur wenn die ersten beiden Fragen bejaht und die dritte verneint wird, führt der Weg zum Schutzweg. In den anderen Fällen greift Absatz 1 nicht.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 40 Abs. 1 und 2, Druckseite 36, PDF-Seite 36 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Musterrecht. Maßgebend ist die im Land eingeführte Fassung."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-40-1.png",
+    "png_app": "03_PNG_App/abb-mbo-40-1.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-40-3",
+    "kommentar_id": "mbo-40-3",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-40-3",
+    "folie": 7,
+    "titel": "Geschoss- und Schachtlösung",
+    "caption": "Die Trennung liegt entweder in jeder Geschossdecke oder in der Schachtumfassung.",
+    "alt": "Zwei Gebäudeschnitte über drei Decken. Links ist die Leitung in jeder Decke verschlossen. Rechts läuft sie in einem durchgehenden Schacht, dessen Wände die Trennung übernehmen. Abzweig und Revisionsöffnung sind mit orange umrandeten Verschlüssen Teil der Trennlinie.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 40 Abs. 3, Druckseite 36 und 37, PDF-Seite 36 und 37 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 41 Abs. 2 und 3, Druckseite 37, PDF-Seite 37 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Die Klassifizierung des Schachts und seiner Abschlüsse ist projektbezogen festzulegen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-40-3.png",
+    "png_app": "03_PNG_App/abb-mbo-40-3.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-41-2",
+    "kommentar_id": "mbo-41-2",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-41-2",
+    "folie": 8,
+    "titel": "Zwei Übertragungswege",
+    "caption": "Innere und äußere Brandübertragung an einer Lüftungsleitung.",
+    "alt": "Schnitt durch eine Wand mit an beiden Enden offen dargestelltem Lüftungskanal. Pfeil 1 verläuft durch das Kanalinnere, Pfeil 2 gestrichelt außen durch den Wandanschluss. Darunter liegt ein getrenntes Kabelschott mit eigenem Nachweis.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 41 Abs. 2 Sätze 1 und 2, Druckseite 37, PDF-Seite 37 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "Ausführung nach der eingeführten Lüftungsanlagen-Richtlinie prüfen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-41-2.png",
+    "png_app": "03_PNG_App/abb-mbo-41-2.png"
+  },
+  {
+    "abbildungs_id": "abb-mbo-85a-1",
+    "kommentar_id": "mbo-85a-1",
+    "app_dokument": "MBO",
+    "app_schluessel": "mbo-85a-1",
+    "folie": 9,
+    "titel": "Vier Entscheidungswege",
+    "caption": "Der Gegenstand der Abweichung bestimmt den Entscheidungsweg.",
+    "alt": "Schema mit der Frage, wovon die Lösung abweicht. Vier Wege: Gesetz nach § 67, technische Regel nach § 85a, Bauart nach § 16a, Produkt nach § 17. Darunter steht jeweils die zuständige Stelle, bei der technischen Regel der Hinweis, dass keine Zulassung nach § 67 vorgesehen ist.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 85a Abs. 1, Druckseite 78, PDF-Seite 78 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 67 Abs. 1, Druckseite 60 und 61, PDF-Seite 60 und 61 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 16a Abs. 2, Druckseite 15, PDF-Seite 15 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 17 Abs. 1, Druckseite 17, PDF-Seite 17 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, §§ 18 bis 20, Druckseite 17 und 18, PDF-Seite 17 und 18 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "P05: Abgrenzung der Abweichungswege im Landesrecht prüfen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mbo-85a-1.png",
+    "png_app": "03_PNG_App/abb-mbo-85a-1.png"
+  },
+  {
+    "abbildungs_id": "abb-v-a-2218",
+    "kommentar_id": "v-a-2218",
+    "app_dokument": "MVVTB",
+    "app_schluessel": "mv-a2218",
+    "folie": 10,
+    "titel": "Drei Fassungsstände",
+    "caption": "Drei Fassungsstände der MLAR und die eigene Einführungsentscheidung des Landes.",
+    "alt": "Zeitleiste mit MLAR 2020, der BMK-Veröffentlichung vom 24.04.2026 und der MVV TB 2026/1 vom 18.12.2026. Ein Pfeil führt von der MVV TB zurück zur Fassung vom 03.09.2020. Darunter steht ein Feld zum Eintragen von Land, Stichtag und eingeführter Fassung.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, A 2.2.1.8 mit Fußnoten 1 und 4, Druckseite 52 und 55, PDF-Seite 53 und 56 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf",
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, Titelseite, Fassungsstand, Druckseite 1, PDF-Seite 1 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P01: Welche Ausgabe darf die App als maßgebend anzeigen? Kein voreingestelltes bundesweites Geltungsdatum. Landesfassung projektbezogen verknüpfen.",
+      "P01: Landesfassung und Stichtag je Vorhaben verknüpfen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-v-a-2218.png",
+    "png_app": "03_PNG_App/abb-v-a-2218.png"
+  },
+  {
+    "abbildungs_id": "abb-v-a-2221",
+    "kommentar_id": "v-a-2221",
+    "app_dokument": "MVVTB",
+    "app_schluessel": "mv-anlagea22211",
+    "folie": 11,
+    "titel": "Garagendecke im Schnitt",
+    "caption": "Zwei alternative Flüssigkeitssperren an einer Garagendecke. Das Schott bleibt daneben erforderlich.",
+    "alt": "Zwei Deckenschnitte mit senkrechtem Rohr. Links trennt ein nichtbrennbarer, flüssigkeitsdichter Verschluss die Flüssigkeit auf der Decke von der Öffnung. Rechts übernimmt dies eine umlaufende Aufkantung von mindestens 30 mm. In beiden Fällen liegt das Schott in der Deckenebene.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, A 2.2.2.1 und Anlage A 2.2.2.1/1, Druckseite 53, 57 und 58, PDF-Seite 54, 58 und 59 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf"
+    ],
+    "prueffragen": [
+      "P07: Welche Garagendecken erfasst die Anlage? Anwendungsfall in der App verpflichtend voranstellen.",
+      "P07: Anwendungsfall § 7 Abs. 3 Satz 1 Nr. 2 M-GarVO und Landesregelung vor Festlegung prüfen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-v-a-2221.png",
+    "png_app": "03_PNG_App/abb-v-a-2221.png"
+  },
+  {
+    "abbildungs_id": "abb-v-anh4-6",
+    "kommentar_id": "v-anh4-6",
+    "app_dokument": "MVVTB",
+    "app_schluessel": "mv-tabelle6",
+    "folie": 12,
+    "titel": "Mindestklassen",
+    "caption": "Nationale Mindestklassen für Kabel- und Rohrabschottungen mit den Prüfbedingungen der Fußnote 1.",
+    "alt": "Tabelle: feuerhemmend S 30 und R 30, hochfeuerhemmend S 60 und R 60, feuerbeständig S 90 und R 90, 120 Minuten S 120 und R 120. S gilt für Kabel, R für Rohre. Ein Kasten erläutert die Rohrendstellungen der Fußnote 1 für die R-Spalte.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, Anhang 4 Abschnitt 6, Tabelle 6 mit Fußnote 1, Druckseite 228, PDF-Seite 229 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-v-anh4-6.png",
+    "png_app": "03_PNG_App/abb-v-anh4-6.png"
+  },
+  {
+    "abbildungs_id": "abb-v-anh4-6-eu",
+    "kommentar_id": "v-anh4-6-eu",
+    "app_dokument": "MVVTB",
+    "app_schluessel": "plus-v-anh4-6-eu",
+    "folie": 13,
+    "titel": "Vier Rohrendstellungen",
+    "caption": "Lesart der europäischen Rohrendstellungen U und C.",
+    "alt": "Vier Schnitte mit Ofen links und Umgebung rechts. U/U ist beidseitig offen, U/C im Ofen offen und außen geschlossen, C/U im Ofen geschlossen und außen offen, C/C beidseitig geschlossen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Delegierte Verordnung (EU) 2024/1681 mit Berichtigung CELEX 32024R1681R(01), 06.03.2024, Berichtigung 14.02.2025, Anhang Teil B Nr. 4 Tabelle 4.7, Fundstelle ohne Seitenzählung | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1681R(01)",
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, Anhang 4 Abschnitt 6, Tabelle 6 Fußnote 1, Druckseite 228, PDF-Seite 229 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf"
+    ],
+    "prueffragen": [
+      "P23: Was deckt eine konkrete EU-Klassifizierung ab? Keine Matrix ohne aktuelle Normvolltexte und Klassifizierungsbericht veröffentlichen.",
+      "P23: Reichweite einer konkreten Klassifizierung nur anhand des Klassifizierungsberichts und der Normvolltexte beurteilen. Der Amtsblatttext der Tabelle 4.7 ist noch am Original gegenzulesen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-v-anh4-6-eu.png",
+    "png_app": "03_PNG_App/abb-v-anh4-6-eu.png"
+  },
+  {
+    "abbildungs_id": "abb-v-anh4-6-mix",
+    "kommentar_id": "v-anh4-6-mix",
+    "app_dokument": "MVVTB",
+    "app_schluessel": "plus-v-anh4-6-mix",
+    "folie": 14,
+    "titel": "Fallstrang und Abzweig",
+    "caption": "Mischinstallation: Metallrohr in der Decke, Kunststoffrohr am Abzweig.",
+    "alt": "Deckenschnitt mit Metallfallstrang in einer Schutzmaßnahme. Oberhalb der Decke schließt ein Kunststoffrohr an. Drei Felder erläutern: Fußnote 1 b gilt ohne Anschluss brennbarer Rohre, ein abP ist laut DIBt nicht möglich, aBG oder vBG muss Rohr, Schutz und Anschluss erfassen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, Anhang 4 Abschnitt 6, Tabelle 6 Fußnote 1 b, Druckseite 228, PDF-Seite 229 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf",
+      "DIBt, Muster-Verwaltungsvorschrift Technische Baubestimmungen (MVV TB), Ausgabe 2026/1 vom 18.12.2026, C 4.5, Druckseite 162, PDF-Seite 163 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Referat/P5/Technische_Bestimmungen/MVVTB_2026-1.pdf",
+      "DIBt, Informationsportal Rohrabschottungen, Kabelabschottungen, Kombiabschottungen, abgerufen 30.12.2026, Bauaufsichtlicher Rahmen, Mischinstallationen, Fundstelle ohne Seitenzählung | https://www.dibt.de/de/bauprodukte/informationsportal-bauprodukte-und-bauarten/produktgruppen/bauprodukte-detail/bauprodukt/rohrabschottungen-kabelabschottungen-kombiabschottungen",
+      "Bauministerkonferenz, Musterbauordnung (MBO), Fassung November 2002, zuletzt geändert 26./27.09.2024, § 16a Abs. 2 Satz 1 Nr. 1 und 2, Druckseite 15, PDF-Seite 15 | https://www.dibt.de/fileadmin/dibt-website/Dokumente/Rechtsgrundlagen/MBO.pdf"
+    ],
+    "prueffragen": [
+      "P10: Ist die konkrete Anschlusskonfiguration erfasst? Originalnachweis und Strangschema vergleichen.",
+      "P10: Anschlusskonfiguration im Originalnachweis mit dem Strangschema vergleichen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-v-anh4-6-mix.png",
+    "png_app": "03_PNG_App/abb-v-anh4-6-mix.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-1",
+    "kommentar_id": "mlar-1",
+    "app_dokument": "MLAR",
+    "app_schluessel": "mlar-1",
+    "folie": 15,
+    "titel": "Prüfaufgaben einer Trasse",
+    "caption": "Eine Sicherheitsstromleitung löst drei getrennte Prüfaufgaben der MLAR aus.",
+    "alt": "Schnitt durch Technikraum und notwendigen Flur. Eine Leitung führt vom Verteiler durch die Wand zu einer Sicherheitsleuchte. Marke a steht am Flurabschnitt, Marke b an der Wanddurchführung, Marke c an der gesamten Leitung für den Funktionserhalt.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 1 Satz 1 a bis c, Sätze 2 bis 5, Druckseite 1, PDF-Seite 1 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-1.png",
+    "png_app": "03_PNG_App/abb-mlar-1.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-3-2-1-pv",
+    "kommentar_id": "mlar-3-2-1-pv",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-3-2-1-pv",
+    "folie": 16,
+    "titel": "PV-Querung als Prüfschema",
+    "caption": "Prüfschema für eine einzelne PV-Leitung über der Brandwand. Der Maßbezug von 0,50 m ist offen.",
+    "alt": "Dachschnitt mit Brandwand, die über die Dachhaut ragt. Eine einzelne Leitung wird in einer nichtbrennbaren Umhüllung mit verschlossenen Enden über die Wand hinweggeführt. Zwei gestrichelte Felder fragen, von wo bis wo die 0,50 m gemessen werden.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 3.2.1 Satz 1 h, Druckseite 3, PDF-Seite 3 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P11: Wo beginnt und endet das 0,50-m-Maß? Vor einer Maßgrafik behördliche Klarstellung einholen. Keine freie Durchbohrung darstellen.",
+      "P11: Bezugskante der 0,50 m vor einer Maßgrafik behördlich klären."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-3-2-1-pv.png",
+    "png_app": "03_PNG_App/abb-mlar-3-2-1-pv.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-3-2-1-lwl",
+    "kommentar_id": "mlar-3-2-1-lwl",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-3-2-1-lwl",
+    "folie": 17,
+    "titel": "Glasfaser am Übergang",
+    "caption": "Satz 5 regelt die Führung in Kanal oder Rohr, Satz 6 das einzelne offen verlegte Kabel.",
+    "alt": "Links zwei nichtbrennbare Kanäle mit verschlossenen Enden, dazwischen ein offener Bogen von höchstens 0,25 m. Rechts ein einzelnes offen verlegtes Lichtwellenleiter- oder Koaxialkabel und darunter die offene Frage nach mehreren nebeneinanderliegenden Kabeln.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 3.2.1 Sätze 5 und 6, Druckseite 3, PDF-Seite 3 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P12: Wann bleibt ein Kabel einzeln? Keine künstliche Aufteilung eines Bündels in Einzelkabel freigeben.",
+      "P12: Wann ein Kabel als einzeln gilt, ist nicht näher bestimmt. Bündel nicht künstlich aufteilen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-3-2-1-lwl.png",
+    "png_app": "03_PNG_App/abb-mlar-3-2-1-lwl.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-3-5-3",
+    "kommentar_id": "mlar-3-5-3",
+    "app_dokument": "MLAR",
+    "app_schluessel": "mlar-3.5.3",
+    "folie": 18,
+    "titel": "Zweiseitige Beanspruchung",
+    "caption": "Unterdecke im notwendigen Flur bei Brand im Deckenhohlraum und bei Brand im Flur.",
+    "alt": "Zwei Schnitte durch einen Flur mit abgehängter Kabeltrasse über einer Unterdecke mit Revisionsabschluss. Links brennt es über der Unterdecke, zusätzlich können Teile der Trasse herabfallen. Rechts brennt es unter der Unterdecke.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 3.5.3 Sätze 1 bis 3, Druckseite 5, PDF-Seite 5 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-3-5-3.png",
+    "png_app": "03_PNG_App/abb-mlar-3-5-3.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-1-3",
+    "kommentar_id": "mlar-4-1-3",
+    "app_dokument": "MLAR",
+    "app_schluessel": "mlar-4.1.3",
+    "folie": 19,
+    "titel": "Abstand zur Nachbaröffnung",
+    "caption": "Zwei Nachweise mit verschiedenen Bezugskanten werden in derselben Wandansicht überlagert.",
+    "alt": "Wandansicht mit Schott links und Türöffnung rechts. Maßpfeil A reicht vom Schottrand bis zur Rohbaukante und misst 180 mm, Maßpfeil B vom Schottrand bis zur Türzarge und misst 200 mm. Rechts stehen die Beispielwerte beider Nachweise und das Auffangmaß von 50 mm.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.1.3, Druckseite 6, PDF-Seite 6 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P14: Wie sind abweichende Bezugskanten zu kombinieren? Maßketten überlagern. Widersprüche vor Einbau lösen.",
+      "P14: Widersprüchliche Bezugskanten vor dem Einbau klären. Tragfähigkeit des Reststegs gesondert prüfen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-1-3.png",
+    "png_app": "03_PNG_App/abb-mlar-4-1-3.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-2-spalt",
+    "kommentar_id": "mlar-4-2-spalt",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-2-spalt",
+    "folie": 20,
+    "titel": "Zwei verschiedene 50-mm-Maße",
+    "caption": "Bündeldurchmesser und lichter Restspalt sind zwei verschiedene Höchstmaße von je 50 mm.",
+    "alt": "Wandansicht mit rundem Kabelbündel in einer verschlossenen Öffnung. Maß 1 bezeichnet den Durchmesser des Bündels, Maß 2 den freien Abstand zwischen Bündel und Bauteil. Beide betragen höchstens 50 mm.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.2 Sätze 1 bis 3, Druckseite 6, PDF-Seite 6 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-2-spalt.png",
+    "png_app": "03_PNG_App/abb-mlar-4-2-spalt.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-1-abstand",
+    "kommentar_id": "mlar-4-3-1-abstand",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-3-1-abstand",
+    "folie": 21,
+    "titel": "Gemischtes Leitungspaar",
+    "caption": "Stahlrohr und Kunststoffrohr in gemeinsamer Öffnung: Mindestabstand 125 mm licht.",
+    "alt": "Ansicht einer gemeinsamen Öffnung mit einem Stahlrohr von 88,9 mm und einem Kunststoffrohr von 25 mm Durchmesser. Zwischen den Rohroberflächen sind mindestens 125 mm, zwischen den Achsen mindestens 181,95 mm eingetragen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.1 Sätze 1 und 2 a und b, Druckseite 7, PDF-Seite 7 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-1-abstand.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-1-abstand.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-1-dicke",
+    "kommentar_id": "mlar-4-3-1-dicke",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-3-1-dicke",
+    "folie": 22,
+    "titel": "Mindestdicke des Verschlusses",
+    "caption": "Mindestdicken von 60, 70 und 80 mm und die davon zu trennende Gesamtdicke des Bauteils.",
+    "alt": "Drei Schnitte mit vollständig vermörtelter Durchführung: mindestens 60 mm bei feuerhemmend, 70 mm bei hochfeuerhemmend, 80 mm bei feuerbeständig. Ein vierter Schnitt zeigt ein 180 mm dickes Bauteil mit 80 mm Mörtelzone und einem markierten Resthohlraum.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.1 Satz 2 c und d, Druckseite 7, PDF-Seite 7 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "Die Richtlinie gibt den Resthohlraum weder ausdrücklich frei, noch regelt sie seine Lage. Auslegung offen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-1-dicke.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-1-dicke.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-2",
+    "kommentar_id": "mlar-4-3-2",
+    "app_dokument": "MLAR",
+    "app_schluessel": "mlar-4.3.2",
+    "folie": 23,
+    "titel": "Exzentrischer Ringspalt",
+    "caption": "Ein Versatz von 4 mm macht aus 15 mm Ringspalt örtlich 11 und 19 mm.",
+    "alt": "Zwei Ansichten einer Bohrung von 90 mm mit Rohr von 60 mm. Zentrisch beträgt der Spalt umlaufend 15 mm. Bei 4 mm Versatz sind es links 11 und rechts 19 mm. Daneben stehen die Höchstwerte 15 mm für aufschäumende Baustoffe und 50 mm für Mineralfaser.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.2 Sätze 1 bis 4, Druckseite 7, PDF-Seite 7 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P15/P16: Ob der Mittelwert genügt und ob der Verschluss über die Tiefe geteilt werden darf, sagt der Richtlinientext nicht. Die örtliche Höchstbreite ist die vorsichtige Planungsannahme und keine amtliche Festlegung."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-2.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-2.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-3-cd",
+    "kommentar_id": "mlar-4-3-3-cd",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-3-3-cd",
+    "folie": 24,
+    "titel": "Maßkette gedämmter Rohre",
+    "caption": "Bei gedämmten Rohren zählt der Abstand zwischen den Dämmoberflächen.",
+    "alt": "Ansicht zweier gedämmter Rohre mit Dämmdurchmessern von 100 und 80 mm. Zwischen den Dämmoberflächen sind mindestens 50 mm, zwischen den Rohrachsen mindestens 140 mm eingetragen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.3 Satz 1 c und d, Druckseite 7 und 8, PDF-Seite 7 und 8 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-3-cd.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-3-cd.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-3-aussen",
+    "kommentar_id": "mlar-4-3-3-aussen",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-3-3-aussen",
+    "folie": 25,
+    "titel": "Dämmwechsel im Längsschnitt",
+    "caption": "Zwei Alternativen bei brennbarer Dämmung außerhalb der Durchführung.",
+    "alt": "Längsschnitt durch ein Rohr mit Dämmung. Im Bauteil und je 500 mm auf beiden Seiten ist die Dämmung nichtbrennbar, danach folgt brennbare Anschlussdämmung. Ein gestricheltes Feld nennt die Alternative Stahlblechumhüllung, deren Maße die Richtlinie nicht angibt.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.3 Satz 1 c und Satz 2, Druckseite 8, PDF-Seite 8 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [
+      "P17: Welche Abmessungen hat die Stahlblechhülle? Keine erfundenen Mindestmaße veröffentlichen.",
+      "P17: Dicke, Länge und Befestigung der Stahlblechumhüllung sind nicht geregelt."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-3-aussen.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-3-aussen.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-3-4-bau",
+    "kommentar_id": "mlar-4-3-4-bau",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-3-4-bau",
+    "folie": 26,
+    "titel": "Schlitz und Ecke im Vergleich",
+    "caption": "Einzelrohr in eigenem Schlitz oder in massiver Wandecke mit zwei Verschlussarten.",
+    "alt": "Zwei Grundrisse. Links liegt das Rohr in einem Wandschlitz, verschlossen mit Dämmung, Putzträger und Putz. Rechts liegt es in einer Ecke aus zwei massiven Wänden, die übrigen Seiten sind mit mehrlagigen Platten geschlossen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.3.4 Sätze 1 und 2 a, b, Druckseite 8, PDF-Seite 8 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-3-4-bau.png",
+    "png_app": "03_PNG_App/abb-mlar-4-3-4-bau.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-4-4-1-fgh",
+    "kommentar_id": "mlar-4-4-1-fgh",
+    "app_dokument": "MLAR",
+    "app_schluessel": "plus-mlar-4-4-1-fgh",
+    "folie": 27,
+    "titel": "Kombischott in Ansicht",
+    "caption": "Prüfskizze zum Mörtel-Kombischott mit den Abständen nach f und g und der Lagefixierung nach h.",
+    "alt": "Ansicht eines vermörtelten Schotts mit zwei Rohrabschottungen R1 und R2. Zwischen ihren Produktaußenkanten und zur Laibung sind jeweils mindestens 100 mm eingetragen. Schwarze Marken zeigen Lagefixierungen im Mörtel. Neben den Buchstaben g und h steht ein gestricheltes Feld mit der Aufschrift oder und Fragezeichen.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 4.4.1 Satz 1 f bis h, Druckseite 8 und 9, PDF-Seite 8 und 9 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf",
+      "DIBt, Meldung Anwendungen von Mörtel-Kombiabschottungen, 21.09.2026, Erläuterung zu 4.4.1, Fundstelle ohne Seitenzählung | https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/anwendungen-von-moertel-kombiabschottungen"
+    ],
+    "prueffragen": [
+      "P20: Wie wirkt das „oder“ zwischen g und h? Beide Maße und Lagefixierung planen. Keine alternative automatische Freigabe.",
+      "P20: Wirkung des Wortes oder zwischen g und h. Bis zur Klärung beide Abstände und die Lagefixierung planen."
+    ],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-4-4-1-fgh.png",
+    "png_app": "03_PNG_App/abb-mlar-4-4-1-fgh.png"
+  },
+  {
+    "abbildungs_id": "abb-mlar-5-2-2",
+    "kommentar_id": "mlar-5-2-2",
+    "app_dokument": "MLAR",
+    "app_schluessel": "mlar-5.2.2",
+    "folie": 28,
+    "titel": "Drei Verteilerkonzepte",
+    "caption": "Drei Konzepte für Verteiler sicherheitstechnischer Anlagen und ihr jeweiliger Nachweisgegenstand.",
+    "alt": "Drei Schemata: a ein Verteiler in eigenem Raum mit feuerwiderstandsfähigen Wänden und Tür, b ein Verteiler in einem Gehäuse mit Verwendbarkeitsnachweis, c ein Verteiler in einer baulichen Umfassung mit zusätzlichem Funktionsbeleg der Einbauten.",
+    "credit": "Eigene Darstellung, Entwurf",
+    "quellen": [
+      "Bauministerkonferenz, Muster-Leitungsanlagen-Richtlinie (MLAR), 10.02.2015, zuletzt geändert 24.04.2026, 5.2.2 a bis c, Druckseite 10, PDF-Seite 10 | https://www.bauministerkonferenz.de/Dokumente/42323222.pdf"
+    ],
+    "prueffragen": [],
+    "status": "Entwurf",
+    "png_master": "02_PNG_Master/abb-mlar-5-2-2.png",
+    "png_app": "03_PNG_App/abb-mlar-5-2-2.png"
+  }
+]
